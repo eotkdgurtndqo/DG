@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>🎄 두근두근 급식실 (크리스마스 & 서버 연동)</title>
+  <title>두근두근 급식실 - 크리스마스 &amp; 서버 연동</title>
   <style>
     :root {
       --bg-dark: #0b261c;
